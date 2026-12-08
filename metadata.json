@@ -1,0 +1,6 @@
+{
+  "name": "Hyper Tv launcher",
+  "description": "Hyper Tv launcher (Hyper TV Beta) by WELL ROXX GAMING — Android TV Launcher & Mobile Companion Remote with CleanYourTV 3.6.0 smooth engine, 140 offline wallpapers, inbuilt Google Gemini AI, Party Mode icon & edge lighting, Blind Voice Engine, and offline Guideline Video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hyper TV Remote</string>
+    <string name="companion_subtitle">Hyper Tv launcher • Wi-Fi &amp; BT Voice • Wireless Updates</string>
+    <string name="reminder_channel_name">TV Turn-Off Reminders</string>
+    <string name="reminder_channel_desc">Alerts when it is time to turn off your Android TV</string>
+    <string name="update_channel_name">Wireless TV Updates</string>
+    <string name="update_channel_desc">Notifications when a new Hyper Tv launcher update is ready to send via Wireless Debugging</string>
+</resources>
